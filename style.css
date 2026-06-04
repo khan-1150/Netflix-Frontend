@@ -1,0 +1,126 @@
+
+* {
+    padding:0;
+    margin:0
+}
+.main{
+    background-image:url("netflix\ bg.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat:no-repeat;
+    height: 100vh;
+   position:relative;
+
+   
+}
+
+body{
+  background-color: black;
+}
+
+.box{
+    height: 120px;
+    width:100%;
+    opacity:1;
+    position:absolute;
+    top:0;
+    display: flex;
+   justify-content: space-between;
+   
+}
+
+
+nav{ 
+    max-width: 80vh;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items:center;
+    height: 80px;
+}
+
+nav img{
+    color:red;
+   width:114px;
+   position:relative;
+   z-index:10;
+   margin-right: 120px;
+}
+
+#button{
+    margin:15px 130px 0 0;
+    opacity: 1;
+    font-weight: 600;
+    border-radius: 15px;
+
+}
+
+div #button{
+    margin-right: 55px;
+}
+
+/* .hero{
+    color: white;
+   align-items: center;
+   display: flex;
+   flex-direction: column;
+   gap:23px;
+   justify-content: center;
+   position: relative;
+   height:100px; 
+ 
+ } */
+
+ .hero {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute; /* or fixed */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 100px; 
+    width: fit-content; /* optional */
+    font-weight: bolder;
+}
+
+.khan{
+    box-sizing: border-box;
+    position:absolute;
+    height: 100px;
+    width: 100%;
+    bottom: 0;
+    
+    /* display: flex; */
+    -webkit-box-align: center;
+    align-items: center;
+    border: solid .25rem transparent;
+    border-top-left-radius: 20% 100%;
+    border-top-right-radius: 20% 100%;
+    border-bottom: none;
+    background-color: rgb(17, 17, 75) ;
+    border-color: rgb(206, 71, 13);
+    gap:25px;
+}
+
+.trend{
+    padding-left: 200px;
+    position:absolute;
+}
+
+.lorem{
+    margin-bottom: 0;
+    transform:translate(90 10);
+    bottom:0
+    
+    
+}
+
+.new{
+    background-color: black;
+}
